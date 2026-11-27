@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "grand luxury ballroom event venue interior with crystal chandeliers"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "grand luxury ballroom event venue interior with crystal chandeliers",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/609020e1d3d2.jpg",
+      "caption": "",
+      "source": "Susan Shek Photography",
+      "original_width": "4824px",
+      "original_height": "3216px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e8f62cf94777.jpg",
+      "caption": "",
+      "source": "Wed Society Houston",
+      "original_width": "1644px",
+      "original_height": "2048px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/41a89ff1ab76.jpg",
+      "caption": "",
+      "source": "Susan Shek Photography",
+      "original_width": "2000px",
+      "original_height": "1333px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d2aea8c6429f.jpg",
+      "caption": "",
+      "source": "The Arlington Resort Hotel & Spa",
+      "original_width": "1600px",
+      "original_height": "1067px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2b53c1b40132.jpg",
+      "caption": "",
+      "source": "Wed Society Houston",
+      "original_width": "1638px",
+      "original_height": "2048px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9b3cc505eceb.jpg",
+      "caption": "",
+      "source": "De Luxe Banquet Hall",
+      "original_width": "1300px",
+      "original_height": "700px"
+    }
+  ]
+}

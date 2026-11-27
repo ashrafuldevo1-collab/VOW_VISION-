@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "luxury wedding cake elegant white and gold design"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "luxury wedding cake elegant white and gold design",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/512d2055343d.jpg",
+      "caption": "",
+      "source": "Pinterest",
+      "original_width": "735px",
+      "original_height": "1102px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3790c4bd5328.jpg",
+      "caption": "",
+      "source": "Pinterest",
+      "original_width": "736px",
+      "original_height": "1401px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e941ca7b7f44.jpg",
+      "caption": "",
+      "source": "Quality Cake Company",
+      "original_width": "803px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8cd0f5a9e0e0.jpg",
+      "caption": "",
+      "source": "Vogue",
+      "original_width": "1600px",
+      "original_height": "2400px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f717cef11352.jpg",
+      "caption": "",
+      "source": "Yelp",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8a88e9f0e2da.jpg",
+      "caption": "",
+      "source": "Sweet E's Bakery",
+      "original_width": "1600px",
+      "original_height": "1343px"
+    }
+  ]
+}

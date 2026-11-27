@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "luxurious banquet hall decorated for wedding celebration with drapery"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "luxurious banquet hall decorated for wedding celebration with drapery",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ba9c5a6c2809.jpg",
+      "caption": "",
+      "source": "Pinterest",
+      "original_width": "736px",
+      "original_height": "1281px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a7c1990dc047.jpeg",
+      "caption": "",
+      "source": "Pexels",
+      "original_width": "5472px",
+      "original_height": "3648px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6c911f816be7.jpeg",
+      "caption": "",
+      "source": "Wed Society® Birmingham",
+      "original_width": "768px",
+      "original_height": "1152px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2909ba2ecd72.jpg",
+      "caption": "",
+      "source": "Dreamstime",
+      "original_width": "1600px",
+      "original_height": "1157px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b99b321067f5.jpeg",
+      "caption": "",
+      "source": "Chandelier Event Venue",
+      "original_width": "975px",
+      "original_height": "1085px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6bea253e1815.jpg",
+      "caption": "",
+      "source": "Hotel Arista",
+      "original_width": "1920px",
+      "original_height": "1282px"
+    }
+  ]
+}

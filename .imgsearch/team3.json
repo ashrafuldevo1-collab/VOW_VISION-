@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "professional headshot portrait of elegant female creative director"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "professional headshot portrait of elegant female creative director",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/483bcf2df2d8.jpg",
+      "caption": "",
+      "source": "Pinterest",
+      "original_width": "736px",
+      "original_height": "1104px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/dca5f5981cd4.jpeg",
+      "caption": "",
+      "source": "Dana Niemeier Photography",
+      "original_width": "1928px",
+      "original_height": "2560px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8bcd41d2b88f.jpg",
+      "caption": "",
+      "source": "Brian DeSimone",
+      "original_width": "2000px",
+      "original_height": "1334px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/edb450209dcf.jpg",
+      "caption": "",
+      "source": "imageat",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/656ba5b2a885.jpg",
+      "caption": "",
+      "source": "Professional Headshot Photographer",
+      "original_width": "2560px",
+      "original_height": "2048px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/86cfefbbe6db.jpg",
+      "caption": "",
+      "source": "Brian DeSimone",
+      "original_width": "2000px",
+      "original_height": "1333px"
+    }
+  ]
+}

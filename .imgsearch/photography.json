@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "wedding photographer and videographer working at event with cameras"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "wedding photographer and videographer working at event with cameras",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/dd213a909c6d.jpg",
+      "caption": "",
+      "source": "Alina Delfino",
+      "original_width": "1920px",
+      "original_height": "1085px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/438fef7871c4.jpg",
+      "caption": "",
+      "source": "tmInspired Photography",
+      "original_width": "1067px",
+      "original_height": "1600px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/71b43bbb5927.jpg",
+      "caption": "",
+      "source": "Intimate Weddings of Orlando",
+      "original_width": "3100px",
+      "original_height": "2067px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/df729f6a4015.jpg",
+      "caption": "",
+      "source": "Paper Birch Collective",
+      "original_width": "1920px",
+      "original_height": "1280px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5625e2993e0d.jpg",
+      "caption": "",
+      "source": "Dreamstime",
+      "original_width": "1600px",
+      "original_height": "1157px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/afbec0cf216a.jpg",
+      "caption": "",
+      "source": "YouTube",
+      "original_width": "1280px",
+      "original_height": "720px"
+    }
+  ]
+}

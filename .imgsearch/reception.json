@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "luxury wedding reception ballroom with chandeliers and elegant table decor at night"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "luxury wedding reception ballroom with chandeliers and elegant table decor at night",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/736eb7d5248f.jpg",
+      "caption": "",
+      "source": "Pinterest",
+      "original_width": "736px",
+      "original_height": "1104px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3fa83f69e4af.png",
+      "caption": "",
+      "source": "Terani Couture",
+      "original_width": "1920px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6f4aa6e44314.jpg",
+      "caption": "",
+      "source": "ELLE Decor",
+      "original_width": "1120px",
+      "original_height": "1122px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/54437ceb97b1.jpg",
+      "caption": "",
+      "source": "The Knot",
+      "original_width": "3389px",
+      "original_height": "2542px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c8120e5afe92.jpg",
+      "caption": "",
+      "source": "Hilton",
+      "original_width": "5906px",
+      "original_height": "3322px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/287c1f0652d2.jpg",
+      "caption": "",
+      "source": "Wedding Forward",
+      "original_width": "1080px",
+      "original_height": "1350px"
+    }
+  ]
+}

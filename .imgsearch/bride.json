@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "elegant bride portrait photography in wedding dress soft light editorial"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "elegant bride portrait photography in wedding dress soft light editorial",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0e1fbf8560ae.jpg",
+      "caption": "",
+      "source": "The Knot",
+      "original_width": "768px",
+      "original_height": "1152px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/18b68f993859.jpg",
+      "caption": "",
+      "source": "Vogue",
+      "original_width": "3282px",
+      "original_height": "4923px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5d53d250923d.jpg",
+      "caption": "",
+      "source": "World's Best Wedding Photos",
+      "original_width": "1597px",
+      "original_height": "2400px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/aaf0cf0704bd.png",
+      "caption": "",
+      "source": "Weddings in Houston",
+      "original_width": "800px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c0214919980c.jpg",
+      "caption": "",
+      "source": "World's Best Wedding Photos",
+      "original_width": "1598px",
+      "original_height": "2400px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/55ccbdbb7d68.jpg",
+      "caption": "",
+      "source": "Wezoree",
+      "original_width": "1080px",
+      "original_height": "1346px"
+    }
+  ]
+}

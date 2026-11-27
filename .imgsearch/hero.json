@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "elegant luxury wedding ceremony outdoor cinematic wide shot with floral arch and candles"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "elegant luxury wedding ceremony outdoor cinematic wide shot with floral arch and candles",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/699f778f5af8.jpg",
+      "caption": "",
+      "source": "Wedding Chicks",
+      "original_width": "1365px",
+      "original_height": "2048px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2e4300b7ffa4.webp",
+      "caption": "",
+      "source": "Green Wedding Shoes",
+      "original_width": "1024px",
+      "original_height": "1544px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/af4a603ef203.jpg",
+      "caption": "",
+      "source": "Angela Flower",
+      "original_width": "1780px",
+      "original_height": "1780px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3732f02915c0.jpg",
+      "caption": "",
+      "source": "The Wedding House",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/01115899e2b0.jpg",
+      "caption": "",
+      "source": "Wedding Chicks",
+      "original_width": "1200px",
+      "original_height": "1799px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d97e8b7961ba.jpg",
+      "caption": "",
+      "source": "Ivory Tribe",
+      "original_width": "1200px",
+      "original_height": "800px"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "wedding dance floor celebration sparklers evening party luxury"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "wedding dance floor celebration sparklers evening party luxury",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/25b1e597653c.jpg",
+      "caption": "",
+      "source": "LA Times",
+      "original_width": "1200px",
+      "original_height": "801px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5f2c2d109025.jpg",
+      "caption": "",
+      "source": "www.tiffanyhofeldt.com",
+      "original_width": "1500px",
+      "original_height": "998px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/653c8effb234.jpg",
+      "caption": "",
+      "source": "World's Best Wedding Photos",
+      "original_width": "2000px",
+      "original_height": "1333px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e5f9da582fd3.jpeg",
+      "caption": "",
+      "source": "Pexels",
+      "original_width": "5747px",
+      "original_height": "3831px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8dc6cca66d1e.jpg",
+      "caption": "",
+      "source": "Melissa Jane Lee -",
+      "original_width": "870px",
+      "original_height": "1158px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4de8d3632ae0.jpg",
+      "caption": "",
+      "source": "Our DJ Rocks",
+      "original_width": "2048px",
+      "original_height": "1365px"
+    }
+  ]
+}

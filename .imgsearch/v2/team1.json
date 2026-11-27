@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "confident businesswoman portrait elegant professional headshot office"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "confident businesswoman portrait elegant professional headshot office",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/eb5674ff0b51.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1500px",
+      "original_height": "1100px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c81229c78647.jpg",
+      "caption": "",
+      "source": "Dreamstime",
+      "original_width": "1066px",
+      "original_height": "1690px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4b37d7bacc54.jpg",
+      "caption": "",
+      "source": "123RF",
+      "original_width": "867px",
+      "original_height": "1300px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b773b39ced5e.jpeg",
+      "caption": "",
+      "source": "Pexels",
+      "original_width": "3648px",
+      "original_height": "4829px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bea422217dc7.jpg",
+      "caption": "",
+      "source": "Rosie Parsons",
+      "original_width": "1500px",
+      "original_height": "2250px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8cec3ec52946.png",
+      "caption": "",
+      "source": "SplitShire",
+      "original_width": "1280px",
+      "original_height": "720px"
+    }
+  ]
+}

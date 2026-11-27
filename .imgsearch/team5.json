@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "professional headshot portrait of female florist designer smiling"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "professional headshot portrait of female florist designer smiling",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1599fbc3d762.png",
+      "caption": "",
+      "source": "Easy-Peasy.AI",
+      "original_width": "2048px",
+      "original_height": "2048px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/eab0701d4f26.png",
+      "caption": "",
+      "source": "Easy-Peasy.AI",
+      "original_width": "2048px",
+      "original_height": "2048px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/12aa1cac9cc1.jpg",
+      "caption": "",
+      "source": "Colorado State University",
+      "original_width": "768px",
+      "original_height": "1152px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/17cb14c43dbe.jpg",
+      "caption": "",
+      "source": "Rosie Parsons",
+      "original_width": "1500px",
+      "original_height": "2250px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/fff2076b2648.jpg",
+      "caption": "",
+      "source": "Interfaith America",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/50825393d634.png",
+      "caption": "",
+      "source": "Easy-Peasy.AI",
+      "original_width": "2048px",
+      "original_height": "2048px"
+    }
+  ]
+}

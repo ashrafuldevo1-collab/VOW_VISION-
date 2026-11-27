@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "stylish groom in classic black tuxedo wedding portrait"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "stylish groom in classic black tuxedo wedding portrait",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1a0dd12bc439.jpg",
+      "caption": "",
+      "source": "Brides and Beyond",
+      "original_width": "1067px",
+      "original_height": "1600px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/34283a6f160c.jpg",
+      "caption": "",
+      "source": "Vogue",
+      "original_width": "1600px",
+      "original_height": "1215px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e4892e5c9c16.jpg",
+      "caption": "",
+      "source": "Wedding Forward",
+      "original_width": "1080px",
+      "original_height": "1350px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a7b68ee58b49.jpg",
+      "caption": "",
+      "source": "SuitShop",
+      "original_width": "1500px",
+      "original_height": "2000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0358f658165c.jpg",
+      "caption": "",
+      "source": "Alberto Nardoni",
+      "original_width": "768px",
+      "original_height": "1376px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f396483fe3d4.jpg",
+      "caption": "",
+      "source": "Wedding Forward",
+      "original_width": "1080px",
+      "original_height": "1350px"
+    }
+  ]
+}

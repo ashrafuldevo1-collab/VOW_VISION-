@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "professional wedding photographer holding camera at ceremony"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "professional wedding photographer holding camera at ceremony",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f39af582e063.png",
+      "caption": "",
+      "source": "Over The Moon",
+      "original_width": "1806px",
+      "original_height": "2258px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/fab668d0f6f3.jpg",
+      "caption": "",
+      "source": "DepositPhotos",
+      "original_width": "1600px",
+      "original_height": "1165px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4e8d6e34574f.jpg",
+      "caption": "",
+      "source": "Carats + Cake",
+      "original_width": "864px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/713e8a0503a9.jpg",
+      "caption": "",
+      "source": "Lauren Kearns Photography",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/60a1997789e9.jpg",
+      "caption": "",
+      "source": "www.nicolechanphotography.com",
+      "original_width": "1044px",
+      "original_height": "1566px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/db16c172adb8.jpg",
+      "caption": "",
+      "source": "iPhone Photography School",
+      "original_width": "1120px",
+      "original_height": "1493px"
+    }
+  ]
+}

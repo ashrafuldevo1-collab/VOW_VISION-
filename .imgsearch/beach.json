@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "luxury destination wedding on tropical beach at sunset with ceremony arch"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "luxury destination wedding on tropical beach at sunset with ceremony arch",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7ba397916dbd.jpg",
+      "caption": "",
+      "source": "Bridie Travel",
+      "original_width": "1400px",
+      "original_height": "932px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/23409f11599d.jpg",
+      "caption": "",
+      "source": "Wedinspire",
+      "original_width": "1400px",
+      "original_height": "931px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cef9932efd2c.jpg",
+      "caption": "",
+      "source": "Pinterest",
+      "original_width": "700px",
+      "original_height": "1244px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/710bfa2bc4f8.jpeg",
+      "caption": "",
+      "source": "Pexels",
+      "original_width": "1124px",
+      "original_height": "750px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f0d96a8132b9.jpg",
+      "caption": "",
+      "source": "Etsy",
+      "original_width": "1120px",
+      "original_height": "928px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d8eb22f264a2.png",
+      "caption": "",
+      "source": "Relationup.com",
+      "original_width": "1600px",
+      "original_height": "900px"
+    }
+  ]
+}

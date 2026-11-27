@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "wedding planner working on event details with clipboard and moodboard elegant desk"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "wedding planner working on event details with clipboard and moodboard elegant desk",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/712ce6ea9195.jpg",
+      "caption": "",
+      "source": "The Knot",
+      "original_width": "1500px",
+      "original_height": "1125px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c5328b0d2b22.png",
+      "caption": "",
+      "source": "Sola Flower Store",
+      "original_width": "2000px",
+      "original_height": "1500px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c91cc65401b7.jpg",
+      "caption": "",
+      "source": "Canva",
+      "original_width": "1600px",
+      "original_height": "900px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d98938f656b1.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "956px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/418dd450c6fc.jpg",
+      "caption": "",
+      "source": "Apartment Therapy",
+      "original_width": "1500px",
+      "original_height": "1500px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a9f00206f763.jpg",
+      "caption": "",
+      "source": "The Creative Accent",
+      "original_width": "1200px",
+      "original_height": "1200px"
+    }
+  ]
+}

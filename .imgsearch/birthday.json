@@ -1,0 +1,47 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "luxurious birthday celebration party decoration with balloons and cake golden theme"
+✅ Got 5 images
+{
+  "success": true,
+  "query": "luxurious birthday celebration party decoration with balloons and cake golden theme",
+  "count": 5,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e0fbb22d6ac6.jpg",
+      "caption": "",
+      "source": "Amazon.com",
+      "original_width": "1600px",
+      "original_height": "1600px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/537eb16bc734.jpg",
+      "caption": "",
+      "source": "Etsy",
+      "original_width": "1080px",
+      "original_height": "1184px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/578b89e2807c.png",
+      "caption": "",
+      "source": "The Cupcake Factory",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/03ef07a145e3.jpg",
+      "caption": "",
+      "source": "StockCake",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0b1355f19c76.jpg",
+      "caption": "",
+      "source": "ARV Decor",
+      "original_width": "1200px",
+      "original_height": "1435px"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "modern corporate conference stage with professional lighting and audience"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "modern corporate conference stage with professional lighting and audience",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3c10e60f5bad.jpg",
+      "caption": "",
+      "source": "The New Yorker",
+      "original_width": "1707px",
+      "original_height": "2560px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4520d1064f8f.jpg",
+      "caption": "",
+      "source": "Vectorworks",
+      "original_width": "5171px",
+      "original_height": "3447px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/27c195a78968.jpg",
+      "caption": "",
+      "source": "Leonardo AI",
+      "original_width": "1200px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/fb8c9cf67c87.jpg",
+      "caption": "",
+      "source": "Harry the hirer",
+      "original_width": "2048px",
+      "original_height": "1333px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a18f5b449e96.webp",
+      "caption": "",
+      "source": "Harry the hirer",
+      "original_width": "1500px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a1aaf15ad595.jpg",
+      "caption": "",
+      "source": "www.infocommshow.org",
+      "original_width": "1151px",
+      "original_height": "768px"
+    }
+  ]
+}

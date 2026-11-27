@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "professional headshot portrait of handsome wedding photographer man"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "professional headshot portrait of handsome wedding photographer man",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/297594a4b687.jpg",
+      "caption": "",
+      "source": "Kristen Marie Weddings + Portraits",
+      "original_width": "1001px",
+      "original_height": "1500px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/76a3046be806.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1500px",
+      "original_height": "1102px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/99c31e6b89cd.png",
+      "caption": "",
+      "source": "Easy-Peasy.AI",
+      "original_width": "2048px",
+      "original_height": "2048px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/167bebd2011b.jpg",
+      "caption": "",
+      "source": "Chris and Cami Photography",
+      "original_width": "799px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4441e4465465.jpg",
+      "caption": "",
+      "source": "Pinterest",
+      "original_width": "675px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1dd872fbd2da.jpg",
+      "caption": "",
+      "source": "AVC Store",
+      "original_width": "1723px",
+      "original_height": "1140px"
+    }
+  ]
+}

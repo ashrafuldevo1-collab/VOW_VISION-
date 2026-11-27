@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "professional headshot portrait of male chef caterer in white uniform"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "professional headshot portrait of male chef caterer in white uniform",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e78175a905e7.png",
+      "caption": "",
+      "source": "Easy-Peasy.AI",
+      "original_width": "2048px",
+      "original_height": "2048px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3e2d83685022.jpg",
+      "caption": "",
+      "source": "Take a Chef",
+      "original_width": "1622px",
+      "original_height": "1622px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f77f59f829c4.jpeg",
+      "caption": "",
+      "source": "The Chef's Garden",
+      "original_width": "1200px",
+      "original_height": "1048px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/83c69cf95fcf.jpg",
+      "caption": "",
+      "source": "Food Network New York City Wine & Food Festival",
+      "original_width": "1875px",
+      "original_height": "2038px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8a984308c0e8.jpg",
+      "caption": "",
+      "source": "StockCake",
+      "original_width": "816px",
+      "original_height": "1456px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e4694bb909e8.png",
+      "caption": "",
+      "source": "Media.io",
+      "original_width": "768px",
+      "original_height": "1024px"
+    }
+  ]
+}

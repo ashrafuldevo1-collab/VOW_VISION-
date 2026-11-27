@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "professional business portrait of elegant event planner woman smiling headshot"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "professional business portrait of elegant event planner woman smiling headshot",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/212e7f29bfd8.png",
+      "caption": "",
+      "source": "Easy-Peasy.AI",
+      "original_width": "768px",
+      "original_height": "1376px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b47f7e006654.jpg",
+      "caption": "",
+      "source": "Lorka AI",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/968803b99161.png",
+      "caption": "",
+      "source": "Easy-Peasy.AI",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c192ab43963f.jpg",
+      "caption": "",
+      "source": "Dreamstime",
+      "original_width": "1026px",
+      "original_height": "1690px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c961ceffc354.jpg",
+      "caption": "",
+      "source": "tiffaneyannphotography.com",
+      "original_width": "1895px",
+      "original_height": "2560px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/195c71878f0c.jpg",
+      "caption": "",
+      "source": "Tully Luxury Travel",
+      "original_width": "960px",
+      "original_height": "960px"
+    }
+  ]
+}

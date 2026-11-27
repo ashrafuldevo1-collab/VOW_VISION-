@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "elegant wedding table setting with gold accents candles fine dining catering"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "elegant wedding table setting with gold accents candles fine dining catering",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d11587220bf1.jpg",
+      "caption": "",
+      "source": "PartySlate",
+      "original_width": "1300px",
+      "original_height": "954px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/280103307fa0.jpg",
+      "caption": "",
+      "source": "Amazon.com",
+      "original_width": "1920px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2edfc547f678.jpg",
+      "caption": "",
+      "source": "The Knot",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/98f4ea5ad987.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "1064px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ca45adb7e00d.jpg",
+      "caption": "",
+      "source": "Town & Country Magazine",
+      "original_width": "1333px",
+      "original_height": "2000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9e4a3f010135.jpg",
+      "caption": "",
+      "source": "Château Saint Georges",
+      "original_width": "1708px",
+      "original_height": "2560px"
+    }
+  ]
+}

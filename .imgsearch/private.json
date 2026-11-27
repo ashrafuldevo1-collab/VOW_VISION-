@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "sophisticated private celebration dinner party intimate elegant setting candles"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "sophisticated private celebration dinner party intimate elegant setting candles",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d0f1696c0eb7.jpeg",
+      "caption": "",
+      "source": "Pexels",
+      "original_width": "3840px",
+      "original_height": "5760px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/eaf6c47b5037.jpg",
+      "caption": "",
+      "source": "Amazon.com",
+      "original_width": "894px",
+      "original_height": "894px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0982b18f2989.jpg",
+      "caption": "",
+      "source": "The Knot",
+      "original_width": "1200px",
+      "original_height": "900px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/45a741dc9490.jpg",
+      "caption": "",
+      "source": "Amazon.com",
+      "original_width": "894px",
+      "original_height": "894px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6064a95ae1d5.jpeg",
+      "caption": "",
+      "source": "Pexels",
+      "original_width": "3024px",
+      "original_height": "4032px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/093675513ec6.jpg",
+      "caption": "",
+      "source": "Coton Colors",
+      "original_width": "1800px",
+      "original_height": "1000px"
+    }
+  ]
+}

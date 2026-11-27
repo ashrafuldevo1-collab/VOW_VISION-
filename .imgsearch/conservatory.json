@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "elegant glass conservatory wedding venue with greenery and chandeliers"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "elegant glass conservatory wedding venue with greenery and chandeliers",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ae3e891ada9a.jpg",
+      "caption": "",
+      "source": "Pinterest",
+      "original_width": "736px",
+      "original_height": "1104px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/25f94d19f697.jpg",
+      "caption": "",
+      "source": "Laura Alpizar Photography",
+      "original_width": "2048px",
+      "original_height": "1365px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/26ea935d3941.jpeg",
+      "caption": "",
+      "source": "Wedding Chicks",
+      "original_width": "2048px",
+      "original_height": "1236px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b1de1b96b8ad.jpg",
+      "caption": "",
+      "source": "Lily & Lime",
+      "original_width": "3600px",
+      "original_height": "2398px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c079802cb63f.jpg",
+      "caption": "",
+      "source": "Tanglewood Conservatories",
+      "original_width": "1552px",
+      "original_height": "1037px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e53a1b602825.jpg",
+      "caption": "",
+      "source": "Wedding Spot",
+      "original_width": "4789px",
+      "original_height": "3592px"
+    }
+  ]
+}

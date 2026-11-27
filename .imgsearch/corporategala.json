@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "elegant corporate gala dinner event with stage lighting and round tables"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "elegant corporate gala dinner event with stage lighting and round tables",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/78efe38cb4b6.webp",
+      "caption": "",
+      "source": "Party Social",
+      "original_width": "1500px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0f74ed895bb0.jpg",
+      "caption": "",
+      "source": "Dreamstime",
+      "original_width": "1600px",
+      "original_height": "963px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0a848f05f952.webp",
+      "caption": "",
+      "source": "Party Social",
+      "original_width": "1200px",
+      "original_height": "800px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/36ec666afe1d.jpg",
+      "caption": "",
+      "source": "Vogue",
+      "original_width": "2560px",
+      "original_height": "1920px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/796c01e7eec7.webp",
+      "caption": "",
+      "source": "Party Social",
+      "original_width": "1400px",
+      "original_height": "933px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5a177dd95c88.jpeg",
+      "caption": "",
+      "source": "PartySlate",
+      "original_width": "1500px",
+      "original_height": "1000px"
+    }
+  ]
+}

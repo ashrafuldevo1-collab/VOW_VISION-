@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "creative male photographer portrait professional headshot studio"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "creative male photographer portrait professional headshot studio",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4f2b6e449ed2.jpg",
+      "caption": "",
+      "source": "theheadshotcreative.com",
+      "original_width": "1536px",
+      "original_height": "1536px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3d6b75ad7d65.jpg",
+      "caption": "",
+      "source": "Rob Faber Photography",
+      "original_width": "1200px",
+      "original_height": "960px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/152c4eec8eb4.jpg",
+      "caption": "",
+      "source": "Caroline Photography",
+      "original_width": "1298px",
+      "original_height": "865px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/47df20727e79.jpg",
+      "caption": "",
+      "source": "FD Photo Studio",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4570f97a50e7.jpg",
+      "caption": "",
+      "source": "Christopher Descano Photography",
+      "original_width": "750px",
+      "original_height": "1125px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/aade6f5b2e74.jpg",
+      "caption": "",
+      "source": "Brian Shumway",
+      "original_width": "1802px",
+      "original_height": "1352px"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "professional headshot portrait of male executive event producer in suit"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "professional headshot portrait of male executive event producer in suit",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/73b0f5f78175.jpg",
+      "caption": "",
+      "source": "Twig & Olive Photography",
+      "original_width": "1000px",
+      "original_height": "1500px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/93899ad84684.jpg",
+      "caption": "",
+      "source": "Peter Hurley Photography",
+      "original_width": "1999px",
+      "original_height": "1334px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7ba0f6473294.jpg",
+      "caption": "",
+      "source": "Dreamstime",
+      "original_width": "1600px",
+      "original_height": "1158px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a2dbd81e1b39.jpg",
+      "caption": "",
+      "source": "WSJ",
+      "original_width": "1278px",
+      "original_height": "1280px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/74ef3707c4f8.jpg",
+      "caption": "",
+      "source": "Peter Hurley Photography",
+      "original_width": "1100px",
+      "original_height": "734px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/be87b0147507.png",
+      "caption": "",
+      "source": "Template.net",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    }
+  ]
+}

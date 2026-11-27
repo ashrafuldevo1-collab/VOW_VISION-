@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "luxury rooftop terrace event venue at dusk with city view and lights"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "luxury rooftop terrace event venue at dusk with city view and lights",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/13ac64cd6e81.jpg",
+      "caption": "",
+      "source": "Hyatt",
+      "original_width": "2560px",
+      "original_height": "1440px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6680bbc133bd.jpg",
+      "caption": "",
+      "source": "Pinterest",
+      "original_width": "736px",
+      "original_height": "1311px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4b06a10ff528.jpeg",
+      "caption": "",
+      "source": "Tagvenue",
+      "original_width": "1680px",
+      "original_height": "1120px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1445dff90c3f.jpg",
+      "caption": "",
+      "source": "Etsy",
+      "original_width": "1402px",
+      "original_height": "1122px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f0a31270f36a.jpg",
+      "caption": "",
+      "source": "Eventective",
+      "original_width": "810px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8c20d090246b.jpg",
+      "caption": "",
+      "source": "Jamul Casino",
+      "original_width": "1440px",
+      "original_height": "958px"
+    }
+  ]
+}

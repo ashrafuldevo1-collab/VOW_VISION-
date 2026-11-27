@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "distinguished groom wedding photography portrait in tuxedo"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "distinguished groom wedding photography portrait in tuxedo",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/09bb003d993c.png",
+      "caption": "",
+      "source": "VARDO",
+      "original_width": "1000px",
+      "original_height": "1630px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b5ca91110fb7.jpg",
+      "caption": "",
+      "source": "SuitShop",
+      "original_width": "3400px",
+      "original_height": "5100px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/94638a1f8a73.jpg",
+      "caption": "",
+      "source": "Hockerty",
+      "original_width": "2500px",
+      "original_height": "2000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c5ada62ce7d4.jpg",
+      "caption": "",
+      "source": "SuitShop",
+      "original_width": "3400px",
+      "original_height": "3609px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/495fdbda8356.jpg",
+      "caption": "",
+      "source": "South China Morning Post",
+      "original_width": "1676px",
+      "original_height": "943px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a240cb25d955.jpg",
+      "caption": "",
+      "source": "haroldclo.com",
+      "original_width": "1922px",
+      "original_height": "2560px"
+    }
+  ]
+}

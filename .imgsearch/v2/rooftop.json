@@ -1,0 +1,47 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "rooftop restaurant terrace evening city skyline lights dining"
+✅ Got 5 images
+{
+  "success": true,
+  "query": "rooftop restaurant terrace evening city skyline lights dining",
+  "count": 5,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/33c478d2f84d.jpg",
+      "caption": "",
+      "source": "Tagvenue",
+      "original_width": "1680px",
+      "original_height": "1680px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f07e7eda468d.jpg",
+      "caption": "",
+      "source": "Melia",
+      "original_width": "2000px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7364e5d87df7.jpg",
+      "caption": "",
+      "source": "www.theskylarknyc.com",
+      "original_width": "1200px",
+      "original_height": "800px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7b388655302a.jpg",
+      "caption": "",
+      "source": "Wallpaper",
+      "original_width": "2000px",
+      "original_height": "1333px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f4ead60886e9.jpg",
+      "caption": "",
+      "source": "Tripadvisor",
+      "original_width": "1200px",
+      "original_height": "1200px"
+    }
+  ]
+}

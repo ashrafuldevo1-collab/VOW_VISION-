@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "royal palace luxury wedding venue ornate grand hall interior"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "royal palace luxury wedding venue ornate grand hall interior",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/867df08a6c1f.jpg",
+      "caption": "",
+      "source": "Amazon.com",
+      "original_width": "894px",
+      "original_height": "894px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/997ce6b62855.jpg",
+      "caption": "",
+      "source": "Dreamstime",
+      "original_width": "1600px",
+      "original_height": "1690px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/dba31f987f6f.jpg",
+      "caption": "",
+      "source": "Susan Shek Photography",
+      "original_width": "1600px",
+      "original_height": "1067px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9017e8109440.jpg",
+      "caption": "",
+      "source": "Palace Hotel",
+      "original_width": "1920px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/939b57416646.jpg",
+      "caption": "",
+      "source": "Golborne Events",
+      "original_width": "3600px",
+      "original_height": "2403px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/549df243061a.jpg",
+      "caption": "",
+      "source": "Vivaah Weddings",
+      "original_width": "1379px",
+      "original_height": "919px"
+    }
+  ]
+}

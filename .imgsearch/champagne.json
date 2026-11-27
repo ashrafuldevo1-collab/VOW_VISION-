@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "champagne glasses toast at elegant wedding celebration warm golden light"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "champagne glasses toast at elegant wedding celebration warm golden light",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e9ed7091518a.jpg",
+      "caption": "",
+      "source": "Dreamstime",
+      "original_width": "897px",
+      "original_height": "1690px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/024d3e58f665.jpg",
+      "caption": "",
+      "source": "Dreamstime",
+      "original_width": "1600px",
+      "original_height": "987px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3a47fadfa1ca.jpg",
+      "caption": "",
+      "source": "Scent of Beauty Design",
+      "original_width": "2000px",
+      "original_height": "2000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/da149570d3d6.jpg",
+      "caption": "",
+      "source": "Scent of Beauty Design",
+      "original_width": "2000px",
+      "original_height": "2000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/84669cae1ae4.jpg",
+      "caption": "",
+      "source": "Waterford Crystal",
+      "original_width": "1200px",
+      "original_height": "1500px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c9431cebd512.jpg",
+      "caption": "",
+      "source": "Waterford Crystal",
+      "original_width": "1200px",
+      "original_height": "1500px"
+    }
+  ]
+}

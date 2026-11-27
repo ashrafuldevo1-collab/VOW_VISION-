@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "warm romantic event lighting decoration string lights candles lanterns evening"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "warm romantic event lighting decoration string lights candles lanterns evening",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/623f9ba49424.jpg",
+      "caption": "",
+      "source": "Etsy",
+      "original_width": "2000px",
+      "original_height": "2000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/55ce639e125b.jpg",
+      "caption": "",
+      "source": "Gardeningetc",
+      "original_width": "2560px",
+      "original_height": "1440px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d0484c40964a.jpg",
+      "caption": "",
+      "source": "Gardeningetc",
+      "original_width": "3200px",
+      "original_height": "1800px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ce718da941a7.jpg",
+      "caption": "",
+      "source": "Jamali Garden",
+      "original_width": "840px",
+      "original_height": "1146px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/180e56f5a3d4.jpg",
+      "caption": "",
+      "source": "Etsy",
+      "original_width": "2000px",
+      "original_height": "1500px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6ac2d43133d0.jpeg",
+      "caption": "",
+      "source": "My Wedding Guide",
+      "original_width": "1740px",
+      "original_height": "1180px"
+    }
+  ]
+}

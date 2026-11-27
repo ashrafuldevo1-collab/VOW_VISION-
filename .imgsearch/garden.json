@@ -1,0 +1,54 @@
+🚀 Initializing Z-AI SDK...
+🔎 Searching images: "romantic garden wedding venue with flowers and fairy lights outdoor reception"
+✅ Got 6 images
+{
+  "success": true,
+  "query": "romantic garden wedding venue with flowers and fairy lights outdoor reception",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bf1eff27e6b7.jpg",
+      "caption": "",
+      "source": "Fearrington Village",
+      "original_width": "2640px",
+      "original_height": "1980px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f00f4ac7a71e.jpg",
+      "caption": "",
+      "source": ":: Avalon Legacy Ranch",
+      "original_width": "1920px",
+      "original_height": "1280px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/54437ceb97b1.jpg",
+      "caption": "",
+      "source": "The Knot",
+      "original_width": "3389px",
+      "original_height": "2542px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b4fb82afba36.jpg",
+      "caption": "",
+      "source": "Fearrington Village",
+      "original_width": "2639px",
+      "original_height": "1759px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/13043619fc31.jpg",
+      "caption": "",
+      "source": "Style Me Pretty",
+      "original_width": "900px",
+      "original_height": "1349px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0232c556f898.jpg",
+      "caption": "",
+      "source": "The White Wren",
+      "original_width": "1500px",
+      "original_height": "1117px"
+    }
+  ]
+}
